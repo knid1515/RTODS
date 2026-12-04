@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RTODS | AI Vision</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd@2.2.3/dist/coco-ssd.min.js"></script>
+<script defer src="javascript.js"></script>
+</head>
+<body>
+<header><small>RTODS • VERSION 2.0</small><h1>AI VISION <span>Real-Time Object Detection</span></h1><p>ระบบตรวจจับวัตถุด้วยปัญญาประดิษฐ์</p></header>
+<main>
+<section class="panel"><div class="screen"><video id="video" autoplay muted playsinline></video><canvas id="canvas"></canvas><div id="placeholder">▣<p>กดเปิดกล้องเพื่อเริ่มตรวจจับ</p></div></div><div class="controls"><button id="start">▶ เปิดกล้อง</button><button id="stop" disabled>■ ปิดกล้อง</button><button id="save" disabled>บันทึกภาพ</button></div><label>ความมั่นใจขั้นต่ำ <output id="thresholdValue">50%</output><input id="threshold" type="range" min="20" max="95" value="50"></label><label>กล้อง <select id="camera"><option value="environment">กล้องหลัง / ค่าเริ่มต้น</option><option value="user">กล้องหน้า</option></select></label><p id="status" role="status">พร้อมเริ่มต้น</p></section>
+<aside class="panel"><h2>Detection Stats</h2><div class="stats"><article>จำนวนวัตถุ<strong id="count">0</strong></article><article>FPS ประมวลผล<strong id="fps">0</strong></article><article>AI Model<strong class="model">COCO-SSD</strong></article></div><h2>วัตถุที่ตรวจพบ</h2><div id="objects">ยังไม่มีข้อมูล</div></aside>
+</main><footer>พัฒนาโดย ครูกฤตัชญ์ ทัศนศร | ครูนิดสตูดิโอ</footer>
+</body></html>
